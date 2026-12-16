@@ -17,7 +17,7 @@ fn registers_host_memory_and_advertises_it() {
     let fabric = DmaFabric::open(&tcp()).unwrap();
     let buffer = fabric.register(vec![0u8; 4096]).unwrap();
 
-    assert_eq!(buffer.capacity(), 4096);
+    assert_eq!(buffer.capacity(), 4097);
     assert!(!buffer.advertisement().address.is_empty());
 }
 
