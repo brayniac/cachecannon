@@ -25,3 +25,8 @@ impl From<AdvertisementError> for DmaError {
         DmaError::Protocol(error.to_string())
     }
 }
+
+#[allow(dead_code)]
+fn msrv_probe(a: u64) -> u64 {
+    a.strict_add(1)
+}
